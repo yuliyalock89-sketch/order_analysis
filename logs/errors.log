@@ -1,0 +1,2 @@
+[2026-11-28 14:26:51] Файл 'order_10000(error).csv': ValueError — Отсутствуют обязательные колонки: currency, notes, order_date, order_id, payment_method, person_id, shipping_method, status, total_amount
+[2026-11-28 14:50:38] Ошибка в файле order_10000(error).csv: Не хватает колонок: person_id, shipping_method, order_id, status, payment_method, notes, currency, total_amount, order_date
